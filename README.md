@@ -7,8 +7,9 @@ The content is organized into chapter-style sections plus a practical end-to-end
 ## Project Sections
 
 - [1. F1 Score Explained](./1_f1_score_explained/) - Notes and an interactive demo for understanding the F1 score.
-- [2. Practical Project](./practical_project/) - Notebooks and code for the full classification modeling workflow.
-- [3. Data](./data/) - Data files used by the project.
+- [2. Exploratory Data Analysis](./2_exploratory_data_analysis/) - Interactive marimo notebook covering data cleaning, missing data analysis, statistical independence tests (Chi-Squared, Cramer's V), and feature correlation exploration with visualizations.
+- [3. Practical Project](./practical_project/) - Notebooks and code for the full classification modeling workflow.
+- [4. Data](./data/) - Data files used by the project.
 
 ## Getting Started
 
